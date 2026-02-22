@@ -1,0 +1,15 @@
+🚀 Features of this AI Chatbot
+
+✅ Chat Functionality - Interact with the AI-powered chatbot
+
+✅ Google Gemini API - Uses free API to generate responses
+
+✅ Loading Animation - Engaging animation before responses
+
+✅ Image Upload - Upload images and ask related questions
+
+✅ Emoji Picker - Emoji picker for enhanced conversations
+
+✅ Responsive Design - Adapts to various screen sizes and devices
+
+✅ Easy Customization - Simple to integrate and personalize to your needs
